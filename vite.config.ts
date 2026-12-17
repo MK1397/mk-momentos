@@ -45,7 +45,7 @@ const cmsContent = {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), cmsContent],
-  server: { host: '0.0.0.0' },
+  server: { host: '0.0.0.0', allowedHosts: ['sb-3iijxf3udky7.vercel.run'] },
   preview: { host: '0.0.0.0' },
   test: {
     environment: 'jsdom',
