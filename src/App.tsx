@@ -17,7 +17,7 @@ const blankNote = 'This part of the archive is ready for its original material. 
 function SiteHeader({ onSearch, onConsole }: { onSearch: () => void; onConsole: () => void }) {
   const [menuOpen, setMenuOpen] = useState(false)
   return <header className="site-header">
-    <Link className="brand" to="/" aria-label="MK Momentos home"><span className="brand-mark">mk</span><span>momentos<span className="brand-dot">.</span></span></Link>
+    <Link className="brand" to="/"><span className="brand-mark">mk</span><span>momentos<span className="brand-dot">.</span></span></Link>
     <nav className={menuOpen ? 'top-nav is-open' : 'top-nav'} aria-label="Main navigation">
       <a onClick={() => setMenuOpen(false)} href="#beginning">About</a>
       <a onClick={() => setMenuOpen(false)} href="#research">Research</a>
@@ -95,7 +95,7 @@ function Hero() {
       </svg>
       <div className="art-note note-bottom"><span>SCIENCE</span> <span>STORY</span> <span>SELF</span></div>
     </div>
-    <a className="scroll-cue" href="#beginning" aria-label="Scroll to introduction"><span /> scroll to explore</a>
+    <a className="scroll-cue" href="#beginning"><span /> scroll to explore</a>
   </section>
 }
 
@@ -175,7 +175,7 @@ function CodingGrandPrix() {
     try { await navigator.clipboard.writeText(snippet); setCopied(true); window.setTimeout(() => setCopied(false), 1800) }
     catch { setCopied(false) }
   }
-  return <section className="coding-section section-pad" id="coding-grand-prix"><div className="network-heading"><div><span className="eyebrow">Scientific playground / coding</span><h2 className="font-serif">The coding <em>grand prix.</em></h2></div><p>A tiny bioinformatics pit stop: read the logic, copy the snippet, and follow along in your own Python environment.</p></div><article className="code-card"><div className="code-toolbar"><div><span className="code-lights"><i/><i/><i/></span><span>gc_content.py</span></div><button onClick={copySnippet} aria-label="Copy Python code"><span>{copied ? 'Copied' : 'Copy code'}</span><Command size={13}/></button></div><pre aria-label="Python code example"><code>{snippet}</code></pre><div className="code-output"><span>OUTPUT</span><code>GC content: 42.9%</code></div><p className="code-note">Example sequence and result are calculated from the displayed snippet.</p></article></section>
+  return <section className="coding-section section-pad" id="coding-grand-prix"><div className="network-heading"><div><span className="eyebrow">Scientific playground / coding</span><h2 className="font-serif">The coding <em>grand prix.</em></h2></div><p>A tiny bioinformatics pit stop: read the logic, copy the snippet, and follow along in your own Python environment.</p></div><article className="code-card"><div className="code-toolbar"><div><span className="code-lights"><i/><i/><i/></span><span>gc_content.py</span></div><button onClick={copySnippet}><span>{copied ? 'Copied' : 'Copy code'}</span><Command size={13}/></button></div><pre aria-label="Python code example"><code>{snippet}</code></pre><div className="code-output"><span>OUTPUT</span><code>GC content: 42.9%</code></div><p className="code-note">Example sequence and result are calculated from the displayed snippet.</p></article></section>
 }
 
 function NotebookSection() {
@@ -215,7 +215,7 @@ function PersonalCollection({ onPlaylist }: { onPlaylist: () => void }) {
     <section className="eras-section section-pad" id="eras"><SectionHeading eyebrow="09 / My eras" title="A life with a few open tabs."/><div className="era-grid">{interests.map((interest, index) => <article className={`era-card era-${index}`} key={interest.label}><span className="era-index">0{index + 1}</span><div><h3>{interest.label}</h3><p>{interest.detail}</p></div><ArrowUpRight size={16}/></article>)}</div></section>
     <MotorsportSection/>
     <section className="listening-section section-pad" id="listening-room"><div className="listening-intro"><span className="eyebrow">10 / The listening room</span><h2 className="font-serif">A soundtrack<br /><em>for the in-between.</em></h2><p>Three songs with a special place in the rotation.</p><button className="button button-primary" onClick={onPlaylist}>Open my playlist <ExternalLink size={14}/></button></div><div className="track-list">{songs.map((song, index) => <div className="track-row" key={song.title}><span className="track-index">0{index + 1}</span><div><strong>{song.title}</strong><span>{song.artist}</span></div><span className="track-note">on repeat</span></div>)}<a className="track-footer" href={profile.spotify} target="_blank" rel="noreferrer">Find me on Spotify <ArrowUpRight size={14}/></a><div className="spotify-embed"><iframe title="Manya Kalra&apos;s featured Spotify playlist" src="https://open.spotify.com/embed/playlist/6wWlf9IqY4NdSs3canMZ0Z?utm_source=generator" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin"/></div></div><div className="album-row" id="vinyl">{albums.map((album) => <article className="album-card" key={album.title}><div className="vinyl-disc"><span /></div><span className="eyebrow">{album.note}</span><h3>{album.title}</h3><p>{album.artist}</p></article>)}</div></section>
-    <section className="books-section section-pad" id="books"><SectionHeading eyebrow="11 / Between the pages" title="A few well-loved pages."/><div className="book-grid">{books.map((book, index) => <article className={`book-item book-${index}`} key={book.title}><button type="button" className="book-cover" aria-expanded={activeBook === book.title} aria-label={`${activeBook === book.title ? 'Hide' : 'Show'} details for ${book.title}`} onClick={() => setActiveBook((current) => current === book.title ? null : book.title)}><div className="cover-rule"/><span>{book.title}</span><small>{book.author}</small></button><div className="book-caption"><h3>{book.title}</h3><p>{book.author}</p>{activeBook === book.title && <span className="book-note" role="status">{book.note}</span>}</div></article>)}</div></section>
+    <section className="books-section section-pad" id="books"><SectionHeading eyebrow="11 / Between the pages" title="A few well-loved pages."/><div className="book-grid">{books.map((book, index) => <article className={`book-item book-${index}`} key={book.title}><button type="button" className="book-cover" aria-expanded={activeBook === book.title} onClick={() => setActiveBook((current) => current === book.title ? null : book.title)}><div className="cover-rule"/><span>{book.title}</span><small>{book.author}</small></button><div className="book-caption"><h3>{book.title}</h3><p>{book.author}</p>{activeBook === book.title && <span className="book-note" role="status">{book.note}</span>}</div></article>)}</div></section>
     <GreenhouseSection/>
     <ObservatorySection/>
     <AtlasSection selected={selected} destination={destination} onDestination={setDestination}/>
@@ -276,7 +276,7 @@ function AtlasSection({ selected, destination, onDestination }: { selected: type
       <div className="destination-tabs" role="group" aria-label="Choose a future destination">{destinations.map((place) => <button type="button" aria-pressed={destination === place.id} className={destination === place.id ? 'destination-tab active' : 'destination-tab'} key={place.id} onClick={() => onDestination(place.id)}>{place.name}<ArrowUpRight size={14}/></button>)}</div>
       <article className="destination-detail" id="destination-panel">
         <figure className="destination-photo">
-          <button type="button" className="destination-photo-trigger" onClick={() => setLightboxOpen(true)} aria-label={`Enlarge photograph: ${selected.photo.title}`}>
+          <button type="button" className="destination-photo-trigger" onClick={() => setLightboxOpen(true)} aria-label={`View photograph: ${selected.photo.title}`}>
             <img src={selected.photo.src} alt={selected.photo.alt} loading="lazy" decoding="async" />
             <span className="photo-open-label">View photograph <ArrowUpRight size={14}/></span>
           </button>
@@ -301,7 +301,7 @@ function QuoteArchive() {
     const alternatives = quoteThemes.filter((quote) => quote.source !== featured.source)
     setFeatured(alternatives[Math.floor(Math.random() * alternatives.length)] ?? quoteThemes[0])
   }
-  return <section className="quotes-section section-pad" id="words"><SectionHeading eyebrow="20 / Words I carry" title="Thoughts that leave a little echo."><p>Source names and themes, not invented verbatim quotations.</p></SectionHeading><article className="quote-discovery" aria-live="polite"><div><span className="eyebrow">A thought to carry</span><p>{featured.thought}</p><span className="quote-source">{featured.source}</span></div><button type="button" className="button button-outline" onClick={discoverAnother}>Find another thought <ArrowUpRight size={14}/></button></article><div className="quote-grid">{quoteThemes.map((quote, index) => <article className="quote-card" key={quote.source}><span className="quote-mark">“</span><p>{quote.thought}</p><span className="quote-source">{quote.source}</span><small>{quote.kind}</small><span className="quote-index">{String(index + 1).padStart(2, '0')}</span></article>)}</div></section>
+  return <section className="quotes-section section-pad" id="words"><SectionHeading eyebrow="20 / Words I carry" title="Thoughts that leave a little echo."><p>Source names and themes, not invented verbatim quotations.</p></SectionHeading><article className="quote-discovery" aria-live="polite"><div><span className="eyebrow">A thought to carry</span><p>{featured.thought}</p><span className="quote-source">{featured.source}</span></div><button type="button" className="button button-outline" onClick={discoverAnother}>Find another thought <ArrowUpRight size={14}/></button></article><div className="quote-grid">{quoteThemes.map((quote) => <article className="quote-card" key={quote.source}><span className="quote-mark">“</span><p>{quote.thought}</p><span className="quote-source">{quote.source}</span><small>{quote.kind}</small></article>)}</div></section>
 }
 
 function Footer() {
