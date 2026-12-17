@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
 @import 'tailwindcss';
 
 :root, :root[data-theme='light'] {
@@ -8,9 +7,9 @@
   --surface-strong: #fff;
   --ink: #1e161b;
   --ink-soft: #6b5862;
-  --muted: #8d7a84;
+  --muted: #6b5862;
   --rose: #d6336c;
-  --rose-deep: #b72a5c;
+  --rose-deep: #a91e50;
   --rose-wash: #f9d8e6;
   --rose-pale: #fcebf1;
   --line: #eadde3;
@@ -30,7 +29,7 @@
   --ink-soft: #8b9bb4;
   --muted: #8b9bb4;
   --rose: #db0a40;
-  --rose-deep: #e11d48;
+  --rose-deep: #ff6b88;
   --rose-wash: #1c2538;
   --rose-pale: #101726;
   --line: #1c2538;
@@ -141,7 +140,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .research-section { background: var(--rose-pale); }
 .research-list { border-top: 1px solid var(--line); }
 .research-row { display: grid; grid-template-columns: 58px 1fr 105px; align-items: center; gap: 20px; padding: 25px 0; border-bottom: 1px solid var(--line); }
-.research-number { color: var(--rose); font-family: 'Playfair Display', Georgia, serif; font-size: 18px; }
+.research-number { color: var(--rose-deep); font-family: 'Playfair Display', Georgia, serif; font-size: 18px; }
 .research-main .eyebrow { font-size: 9px; }
 .research-main h3 { margin: 5px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 500; }
 .research-main p { margin: 0; color: var(--ink-soft); font-size: 11px; }
@@ -217,7 +216,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .listening-intro > p { margin: 14px 0 20px; color: var(--ink-soft); font-size: 12px; }
 .track-list { border-top: 1px solid var(--line); }
 .track-row { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; padding: 15px 0; border-bottom: 1px solid var(--line); }
-.track-index { color: var(--rose); font-family: 'Playfair Display', Georgia, serif; font-size: 15px; }
+.track-index { color: var(--rose-deep); font-family: 'Playfair Display', Georgia, serif; font-size: 15px; }
 .track-row strong, .track-row span:not(.track-index):not(.track-note) { display: block; }
 .track-row strong { font-size: 11px; font-weight: 600; }
 .track-row div > span { margin-top: 3px; color: var(--ink-soft); font-size: 10px; }
@@ -252,7 +251,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .poetry-section { background: var(--rose-pale); }
 .poem-list { border-top: 1px solid var(--line); }
 .poem-row { display: grid; grid-template-columns: 44px 1fr 35px; align-items: center; gap: 12px; padding: 16px 2px; border-bottom: 1px solid var(--line); }
-.poem-index { color: var(--rose); font-family: 'Playfair Display', Georgia, serif; font-size: 15px; }
+.poem-index { color: var(--rose-deep); font-family: 'Playfair Display', Georgia, serif; font-size: 15px; }
 .poem-row h3 { margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 18px; font-weight: 500; }
 .poem-row p { margin: 3px 0 0; color: var(--muted); font-size: 10px; }
 .poem-row > a { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--rose-deep); }
@@ -274,7 +273,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .quote-card p { min-height: 52px; margin: 9px 0 14px; color: var(--ink); font-family: 'Playfair Display', Georgia, serif; font-size: 14px; line-height: 1.5; }
 .quote-source { display: block; color: var(--rose-deep); font-size: 10px; font-weight: 600; }
 .quote-card small { display: block; margin-top: 4px; color: var(--muted); font-size: 8px; }
-.quote-index { position: absolute; right: 15px; bottom: 14px; color: var(--line); font-family: 'Playfair Display', Georgia, serif; font-size: 18px; }
 .greenhouse-section { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 10%; background: var(--page); }
 .greenhouse-art { display: grid; min-height: 300px; place-items: center; background: var(--rose-pale); }
 .greenhouse-window { position: relative; width: 210px; height: 250px; overflow: hidden; border: 1px solid var(--line); border-radius: 100px 100px 3px 3px; background: linear-gradient(180deg, var(--surface) 0 62%, var(--rose-wash) 62%); }
@@ -351,7 +349,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .bucket-section { background: var(--surface); }
 .bucket-list { border-top: 1px solid var(--line); }
 .bucket-list > div { display: grid; grid-template-columns: 52px 1fr; align-items: center; gap: 15px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.bucket-list span { color: var(--rose); font-family: 'Playfair Display', Georgia, serif; font-size: 14px; }
+.bucket-list span { color: var(--rose-deep); font-family: 'Playfair Display', Georgia, serif; font-size: 14px; }
 .bucket-list p { margin: 0; color: var(--ink-soft); font-size: 12px; }
 .thoughts-section { background: var(--rose-wash); text-align: center; }
 .thoughts-section blockquote { max-width: 750px; margin: 22px auto 12px; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(23px, 3vw, 38px); font-style: italic; line-height: 1.4; }
@@ -438,17 +436,18 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .terminal-form input { min-width: 0; flex: 1; border: 0; outline: none; background: transparent; color: #f5e8ed; font-family: inherit; font-size: 11px; }
 .terminal-disclaimer { margin: 0; padding: 0 14px 12px; color: #937985; font-family: 'DM Sans', sans-serif; font-size: 9px; }
 .motorsport-section { background: #101726; color: #edf2f9; }
-.motorsport-section .eyebrow { color: #e11d48; }
+.motorsport-section .eyebrow { color: #ff6b88; }
 .motorsport-header, .garage-heading, .network-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 27px; }
 .motorsport-header h2, .garage-heading h2, .network-heading h2 { margin: 11px 0 0; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(30px, 4vw, 43px); font-weight: 500; line-height: 1.2; }
 .motorsport-header h2 em, .garage-heading h2 em, .network-heading h2 em { color: #e11d48; }
 .motorsport-header .button-outline { border-color: #344056; color: #edf2f9; }
 .driver-grid, .garage-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .driver-card { position: relative; display: flex; min-height: 147px; align-items: end; justify-content: space-between; overflow: hidden; padding: 20px; border: 1px solid #263047; background: #0d1322; }
-.driver-number { position: absolute; top: -19px; right: 13px; color: rgb(225 29 72 / 10%); font-size: 115px; font-weight: 700; line-height: 1; }
+.driver-number { position: absolute; top: -19px; right: 13px; color: #ff6b88; font-size: 115px; font-weight: 700; line-height: 1; }
 .driver-card > div, .driver-caption { position: relative; z-index: 1; }
 .driver-card h3, .garage-caption h3 { margin: 5px 0 0; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 500; }
-.driver-caption, .team-strip span, .race-message, .garage-status { color: #8b9bb4; font-size: 9px; }
+.driver-caption, .team-strip span, .race-message, .garage-status { color: var(--muted); font-size: 9px; }
+.motorsport-section .driver-caption, .motorsport-section .team-strip span, .motorsport-section .race-message { color: #8b9bb4; }
 .team-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 17px; padding: 13px 16px; border: 1px solid #263047; background: #0d1322; }
 .team-strip strong { color: #edf2f9; font-size: 10px; }
 .team-strip i { width: 1px; height: 19px; margin: 0 6px; background: #344056; }
@@ -494,7 +493,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .notebook-section { display: grid; grid-template-columns: 1fr 200px; align-items: center; gap: 9%; background: var(--rose-wash); }
 .notebook-paper { max-width: 520px; padding: 25px; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
 .notebook-paper h2 { margin: 12px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 33px; font-weight: 500; line-height: 1.2; }
-.notebook-paper h2 em, .motorsport-header h2 em, .garage-heading h2 em, .network-heading h2 em { color: var(--rose-deep); }
+.notebook-paper h2 em, .garage-heading h2 em, .network-heading h2 em { color: var(--rose-deep); }
+.motorsport-header h2 em { color: #e11d48; }
 .notebook-paper > p { color: var(--ink-soft); font-size: 11px; line-height: 1.8; }
 .notebook-rule { display: block; margin-top: 20px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: 9px; }
 .notebook-side { display: flex; flex-direction: column; gap: 8px; color: var(--ink-soft); }
